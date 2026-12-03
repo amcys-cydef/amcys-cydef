@@ -177,7 +177,7 @@ As the founder of **AMCYS Cyber Defence**, I am building a cybersecurity brand f
 
 <br>
 
-<a href="https://github.com/amcys-cydef/my-project">
+<a href="https://github.com/amcys-cydef/my-project/blob/main/README.md">
 <img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-C49A45?style=for-the-badge&logo=github&logoColor=white&labelColor=222222"
      alt="Explore My Projects">
 </a>
@@ -203,7 +203,8 @@ As the founder of **AMCYS Cyber Defence**, I am building a cybersecurity brand f
 **Breaking Security Assumptions. Strengthening Digital Defences.**
 
 <a href="https://amcys.com">
-<img src="https://img.shields.io/badge/VISIT_AMCYS.COM-C49A45?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=222222">
+<img src="https://img.shields.io/badge/VISIT_AMCYS.COM-C49A45?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=222222"
+     alt="Visit AMCYS">
 </a>
 
 </div>
@@ -243,15 +244,18 @@ alt="GitHub Contribution Streak">
 <div align="center">
 
 <a href="https://github.com/amcys-cydef">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-C49A45?style=for-the-badge&logo=github&logoColor=white&labelColor=222222">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-C49A45?style=for-the-badge&logo=github&logoColor=white&labelColor=222222"
+     alt="GitHub">
 </a>
 
 <a href="https://x.com/amcys_cydef">
-<img src="https://img.shields.io/badge/FOLLOW_ON_X-222222?style=for-the-badge&logo=x&logoColor=white">
+<img src="https://img.shields.io/badge/FOLLOW_ON_X-222222?style=for-the-badge&logo=x&logoColor=white"
+     alt="X">
 </a>
 
 <a href="https://www.instagram.com/amrinaktarmim?avpt=MWJidmRoeXZxZWVvdA==">
-<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-C49A45?style=for-the-badge&logo=instagram&logoColor=white&labelColor=222222">
+<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-C49A45?style=for-the-badge&logo=instagram&logoColor=white&labelColor=222222"
+     alt="Instagram">
 </a>
 
 <br><br>
@@ -280,6 +284,8 @@ amrinaktermim430@gmail.com
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=C49A45&height=100&section=footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=C49A45&height=100&section=footer"
+     width="100%"
+     alt="Footer">
 
 </div>
